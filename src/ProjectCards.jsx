@@ -3,6 +3,8 @@ import { Container, Row, Col } from 'reactstrap';
 import ExperienceCard from './ExperienceCard.jsx';
 import yugiAI from './logos/projects/yugi-ai.png';
 import durak from './logos/projects/durak.png';
+import koopa from './logos/projects/koopas-revenge.png';
+import koopa2 from './logos/projects/koopas-revenge-2.png';
 import portfolio98 from './logos/projects/portfolio98.png';
 import paycheck from './logos/projects/paycheck.png';
 
@@ -20,6 +22,24 @@ export default class ProjectCards extends Component {
                     liveUrl: "https://yugiai.com/",
                     repoUrl: "https://github.com/bavrumov/Yugi-AI",
                     date: "Feb 2025"
+                },
+                {
+                    name: "Koopa's Revenge 3DS",
+                    img: koopa,
+                    description: "Native Nintendo 3DS port of Lambta's classic Flash platformer. Not an emulator: the game's ActionScript is recompiled to C and its vector art to textures. Adds a widescreen view, touch controls, and save states. Click the title to play the original in your browser.",
+                    url: "https://bavrumov.github.io/?run=akr.exe",
+                    liveUrl: "https://bavrumov.github.io/?run=akr.exe",
+                    repoUrl: "https://github.com/bavrumov/koopas-revenge-3ds",
+                    date: "Dec 2026"
+                },
+                {
+                    name: "Koopa's Revenge 2 3DS",
+                    img: koopa2,
+                    description: "The much bigger sequel, ported the same way: over 7,000 scripts and 7,500 images recompiled to run at 30 fps on an original 3DS. Adds level select, on-device medals, and save states. Click the title to play the original in your browser.",
+                    url: "https://bavrumov.github.io/?run=akr2.exe",
+                    liveUrl: "https://bavrumov.github.io/?run=akr2.exe",
+                    repoUrl: "https://github.com/bavrumov/koopas-revenge-2-3ds",
+                    date: "Dec 2026"
                 },
                 {
                     name: "bavrumov.github.io",
