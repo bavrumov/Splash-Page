@@ -1,6 +1,6 @@
 # borisavrumov.com
 
-Personal splash page for [Boris Avrumov](https://www.borisavrumov.com) — a software engineer based in NYC with 6+ years of experience in FinTech and AWS.
+Personal splash page for [Boris Avrumov](https://www.borisavrumov.com) — a software engineer based in NYC with 8+ years of experience in FinTech and AWS.
 
 ## Live Site
 
